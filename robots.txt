@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuexmenbot.github.io/cold-email-swipefile/sitemap.xml
